@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 
 # ---------------- CONFIG ----------------
-API_URL = "https://fast-api-czmg.onrender.com"   # change after deployment
+API_URL = "https://fast-api-czmg.onrender.com/predict"   # change after deployment
 
 st.set_page_config(
     page_title="Insurance Price Predictor",
